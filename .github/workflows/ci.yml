@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install test runner
-        run: python -m pip install pytest
+        run: python -m pip install "pytest==9.2.0"
       - name: Unit tests and fixture contracts
         run: python -m pytest -q tests
       - name: Self-scan against doc budgets
